@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-cndash = { git = "https://github.com/courtois-neuromod/cneuromod.dash.code", rev = "b5dfcbf6e0f8f085081bb9a0ba7591744d0abfd3" }
+cndash = { git = "https://github.com/courtois-neuromod/cneuromod.dash.code", rev = "2f3535befacf05a80aef81fd121acf62146f3902" }
 
 [tool.pytest.ini_options]
 # Confine collection to tests/: source_data/ will hold a symlinked datalad checkout.

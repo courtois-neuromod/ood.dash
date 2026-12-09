@@ -2,7 +2,7 @@
   "command": "/home/pbellec/git/ood.dash/.venv/bin/invoke run --subject 01",
   "environment": {
     "lockfiles": {
-      "uv.lock": "4b58f62a396b42763f4f6147aee9d8ef6fbe5b1383926070f69980f95d1c25ce"
+      "uv.lock": "a93c309f30c5ade2db3e79e4993cdebcfe235c6466be878802be72e9e01c6dec"
     },
     "packages": {
       "airoh": "0.6.0",
@@ -603,8 +603,8 @@
       "size_bytes": 20912
     },
     "player/config.json": {
-      "sha256": "85ab0f6f51fbe11f243a607fe86ff725681935ff0a7975dc6202e0cacadb8a70",
-      "size_bytes": 1049
+      "sha256": "4ac3b629737e9e528c03202ff670e351bf44e9a179b5eae056dbf8287a792bc7",
+      "size_bytes": 1009
     },
     "player/index.html": {
       "sha256": "ed29522a7ae80a832fb5e975197a50c2df89fb343ea2882af236a7a8cfa5eb8a",
@@ -671,10 +671,10 @@
       "size_bytes": 7631
     }
   },
-  "recorded_at": "2026-12-09T14:50:27+00:00",
+  "recorded_at": "2026-12-09T15:11:05+00:00",
   "repository": {
-    "branch": null,
-    "commit": null,
+    "branch": "main",
+    "commit": "80210549962394a473c64818b50778f88784d579",
     "dirty": true,
     "remote": null,
     "toplevel": "/home/pbellec/git/ood.dash"
