@@ -1,0 +1,686 @@
+{
+  "command": "/home/pbellec/git/ood.dash/.venv/bin/invoke run --subject 01",
+  "environment": {
+    "lockfiles": {
+      "uv.lock": "4b58f62a396b42763f4f6147aee9d8ef6fbe5b1383926070f69980f95d1c25ce"
+    },
+    "packages": {
+      "airoh": "0.6.0",
+      "cndash": "0.7.0",
+      "invoke": "3.0.3",
+      "pandas": "3.1.2",
+      "pytest": "9.2.0",
+      "ruff": "0.17.6"
+    },
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.14.0"
+  },
+  "inputs": {
+    "assets": {
+      "cneuromod_all": {
+        "commit": "0e3a8f6f6ea134c16060486de485848e1931c24d",
+        "resolved_path": "/home/pbellec/git/cneuromod.all",
+        "sha256": null
+      },
+      "ood_annotations": {
+        "commit": "4c188c2a9a4bbe327631e7e07131048f68031346",
+        "resolved_path": "/home/pbellec/git/ood.dash/source_data/ood.annotations",
+        "sha256": null
+      },
+      "parcel_labels": {
+        "commit": null,
+        "resolved_path": "/home/pbellec/git/ood.dash/source_data/cneuromod2026_parcels.tsv",
+        "sha256": "f88291d76012afcab7539ebb7a6f5feb9ee31d7c99d26291b71977d72b432a44"
+      },
+      "template_t1": {
+        "commit": null,
+        "resolved_path": "/home/pbellec/git/ood.dash/source_data/nilearn",
+        "sha256": null
+      }
+    },
+    "manifest_file": "source_data/MANIFEST.json",
+    "manifest_sha256": "e0cf642cf91b8da680f4b8afb893bc212b0f5a903733c480a71cf11229e168e7"
+  },
+  "outputs": {
+    "alignment.tsv": {
+      "sha256": "c79f0deedfd71d3b18248d2e8b5f1364bd2c83c6da764b9f4463bd878493f990",
+      "size_bytes": 919
+    },
+    "bundle/atlas/sub-01/bg.webp": {
+      "sha256": "6795df28a7404b79f47a2eb808d1aacbb00875e0ab36f545587ba6b37b81ac1d",
+      "size_bytes": 574458
+    },
+    "bundle/atlas/sub-01/labels.png": {
+      "sha256": "538e486143751341b5a277588883ef9bdc63c25e40c2f2c6b7337052d7179332",
+      "size_bytes": 135930
+    },
+    "bundle/atlas/sub-01/parcels.json": {
+      "sha256": "2a3a53fdceb421441fdda14a908a42c270ab94203bb7213633215b0c56d0b5eb",
+      "size_bytes": 223512
+    },
+    "bundle/atlas/sub-01/surf_bg.png": {
+      "sha256": "aa66c1003ae5610777131fe3b8a147055f8635ff5e958b7b6353242d3af6a50f",
+      "size_bytes": 49465
+    },
+    "bundle/atlas/sub-01/surf_labels.png": {
+      "sha256": "079ef7858e9028ec3638ba631c9e62983d16367d730db26f4e90236b326f3137",
+      "size_bytes": 110925
+    },
+    "bundle/index.json": {
+      "sha256": "9630fc200e94428253d2ecbd66526dbd566040e483a3094edc7d04db9dffb782",
+      "size_bytes": 7795
+    },
+    "bundle/stim/chaplin1/audio_envelope.bin": {
+      "sha256": "019ed4a1b71c1650bdef96f7fd94c7e52b8277a724bdf7bf3d38d67b246bb00b",
+      "size_bytes": 64314
+    },
+    "bundle/stim/chaplin1/audio_envelope.json": {
+      "sha256": "35d89ca494403be7b87047a7f52802062778865989429ad45e9dbd02cefbcaa0",
+      "size_bytes": 246
+    },
+    "bundle/stim/chaplin1/events.json": {
+      "sha256": "7e5f31cdccaf6a7deeb1e3f92125bf1f00345065b6076ac28cec3522216a4f1c",
+      "size_bytes": 42
+    },
+    "bundle/stim/chaplin1/video.mp4": {
+      "sha256": "a323caf91f11af0ee666da542af8ca3deab7368c474a9b68aaff17fe65f2393f",
+      "size_bytes": 61898943
+    },
+    "bundle/stim/chaplin2/audio_envelope.bin": {
+      "sha256": "189bb81966847381b81737950ae46ae14babad4aa541062ee59c4c2f62c418c9",
+      "size_bytes": 60320
+    },
+    "bundle/stim/chaplin2/audio_envelope.json": {
+      "sha256": "3636953c6faec33387b1500ce0a5e1f6d33322d5860f441c9e0bd9388dd1427b",
+      "size_bytes": 246
+    },
+    "bundle/stim/chaplin2/events.json": {
+      "sha256": "06ef9e77524bef3ea9c5d9915bf839725d9d7c263142f0b4e86ca63fd8c4e612",
+      "size_bytes": 42
+    },
+    "bundle/stim/chaplin2/video.mp4": {
+      "sha256": "a972d7f881c5c364aa8b5713c8ee68e109beda326edbf939abccbf36c76a6597",
+      "size_bytes": 44149398
+    },
+    "bundle/stim/mononoke1/audio_envelope.bin": {
+      "sha256": "8a0f5445c92e5157a971012ff010cecf1d3675215137458339ab3d724ec4edb5",
+      "size_bytes": 63058
+    },
+    "bundle/stim/mononoke1/audio_envelope.json": {
+      "sha256": "d9a4ac9d29cdf5e3c3aa18afdd6c2ca8dbbc221aefa6cffc3554526fdfa9a972",
+      "size_bytes": 246
+    },
+    "bundle/stim/mononoke1/events.json": {
+      "sha256": "41fee868f6325da42730e3be45076ef3079795e1246ff4da3f0e7f3d6a6fa945",
+      "size_bytes": 79321
+    },
+    "bundle/stim/mononoke1/video.mp4": {
+      "sha256": "ca427c8c30c65b1b7244aefd09fb7eee40a2b0b2e39c2bffef321cbddc450a68",
+      "size_bytes": 63531913
+    },
+    "bundle/stim/mononoke2/audio_envelope.bin": {
+      "sha256": "88c972fdf5db88e7cedabb8b475117190c45e1fabad0689cde5b3aeddfe88c20",
+      "size_bytes": 63508
+    },
+    "bundle/stim/mononoke2/audio_envelope.json": {
+      "sha256": "e2ae301a04aafbfbdd88d9bb39a4e94366cba675d59748fac7f3bee5fef1ae7f",
+      "size_bytes": 246
+    },
+    "bundle/stim/mononoke2/events.json": {
+      "sha256": "9ef8f03a5440ba207a62f863b5bdb2ad634b3ee123aee5025227c47140ddb458",
+      "size_bytes": 102855
+    },
+    "bundle/stim/mononoke2/video.mp4": {
+      "sha256": "dfa0c57f074de31a72f79560295432d1b3350f053f801fd244a13d92cd1fa0e0",
+      "size_bytes": 60696014
+    },
+    "bundle/stim/passepartout1/audio_envelope.bin": {
+      "sha256": "b7f653261bf4f2844f74b38b7e599e33b71de7b4ba04a9a974dda33e07b6bd6b",
+      "size_bytes": 62828
+    },
+    "bundle/stim/passepartout1/audio_envelope.json": {
+      "sha256": "2502a56db8d7a6671925fb0e1d697db8ecff95e068634a61dca92c928a15eba2",
+      "size_bytes": 246
+    },
+    "bundle/stim/passepartout1/events.json": {
+      "sha256": "50527aeed821ab221dadc0f457b1f1d68a2ed0c5b05dd53848bb874310e84f0a",
+      "size_bytes": 163133
+    },
+    "bundle/stim/passepartout1/video.mp4": {
+      "sha256": "6e71509e412ff5f357da2a01dde54e26fdca6bec5772270da86fa1cda0203b77",
+      "size_bytes": 70441415
+    },
+    "bundle/stim/passepartout2/audio_envelope.bin": {
+      "sha256": "36773e746e114c92d714504c3a05cdf078cf9460699b5a586380f3fc824c61db",
+      "size_bytes": 65028
+    },
+    "bundle/stim/passepartout2/audio_envelope.json": {
+      "sha256": "97e3a80ba82a70954d5f02a48648dba6f18ccf4f110edccb70924364b9a44b53",
+      "size_bytes": 245
+    },
+    "bundle/stim/passepartout2/events.json": {
+      "sha256": "2bdb0128301129a3a07e18993db0da701fda0e42ee2203027ac630569147a320",
+      "size_bytes": 158715
+    },
+    "bundle/stim/passepartout2/video.mp4": {
+      "sha256": "4fec810d1cf3c8c7f5d72ae30aa61ef16f8fbaf4763d1ed08c7e2a9e90884e04",
+      "size_bytes": 71077714
+    },
+    "bundle/stim/planetearth1/audio_envelope.bin": {
+      "sha256": "540e7379231b7d571f13b7db89705306b16d00d9f49c46475e6191321c732bbe",
+      "size_bytes": 64528
+    },
+    "bundle/stim/planetearth1/audio_envelope.json": {
+      "sha256": "b75c70d2aab0bdb3520e2fe510fb45360bbeec0265afe28c076ea5d148dd8c70",
+      "size_bytes": 246
+    },
+    "bundle/stim/planetearth1/events.json": {
+      "sha256": "5ace2b8f613c9f0bd253f936d72b159a0589403045151eba1b97b65e33b3ea69",
+      "size_bytes": 63345
+    },
+    "bundle/stim/planetearth1/video.mp4": {
+      "sha256": "8339d9b0323777e77953c2b938702067e4c9fe6fc710019900af17e45b6603bb",
+      "size_bytes": 71563969
+    },
+    "bundle/stim/planetearth2/audio_envelope.bin": {
+      "sha256": "8d25ffd95611f9ad34d4017ca2504e1c98f11a17a5c51bf98e3d3c40bbac5d20",
+      "size_bytes": 62326
+    },
+    "bundle/stim/planetearth2/audio_envelope.json": {
+      "sha256": "536038837f09998dc535f7d0dc5d1ae188742f05435628b885002e1b50f2fca0",
+      "size_bytes": 246
+    },
+    "bundle/stim/planetearth2/events.json": {
+      "sha256": "ad52752bde3a61569c822721b4f32d5c5af6f817ea19c7d070640ebdf04c224d",
+      "size_bytes": 64957
+    },
+    "bundle/stim/planetearth2/video.mp4": {
+      "sha256": "c359d6d1d1a25f9dea5d486bf0fd8cff62fc0c966e4a1e95ca77475b7d953edb",
+      "size_bytes": 79591455
+    },
+    "bundle/stim/pulpfiction1/audio_envelope.bin": {
+      "sha256": "0e5c59a587545025e67aff5a4bbbd77c1c1ddd7811a7c49ff024c80d74705766",
+      "size_bytes": 69760
+    },
+    "bundle/stim/pulpfiction1/audio_envelope.json": {
+      "sha256": "1b9718f9b6f1d24856e0dd363861bf0603d41ee6d41a79933a955fdd7366e0ec",
+      "size_bytes": 246
+    },
+    "bundle/stim/pulpfiction1/events.json": {
+      "sha256": "9a29786769fac419e76fae4f698b2f9fa8f80d5d1401c941f0f363ced26d5663",
+      "size_bytes": 44561
+    },
+    "bundle/stim/pulpfiction1/video.mp4": {
+      "sha256": "c8e32560e5bac30fb73ac5644a98d638241e4d5f409e6787e17bc29a25a7738d",
+      "size_bytes": 46438455
+    },
+    "bundle/stim/pulpfiction2/audio_envelope.bin": {
+      "sha256": "4cf8882b6fe33555f687048e6a5e9d5cae8b7af52e907af545fa6732d1f7b51d",
+      "size_bytes": 56360
+    },
+    "bundle/stim/pulpfiction2/audio_envelope.json": {
+      "sha256": "add6194f6f3c1de49f816e3698cb6560c938936fb6951997e20303d3d42478a9",
+      "size_bytes": 244
+    },
+    "bundle/stim/pulpfiction2/events.json": {
+      "sha256": "2a539506b4b01993b9541d0918248433ad02a0e5da669f1044270e068ec06406",
+      "size_bytes": 56875
+    },
+    "bundle/stim/pulpfiction2/video.mp4": {
+      "sha256": "b5ccfe2d4e215b66eb1f6fd87cc6886e4c680ac3bb5e41bea4b37e330c8c50b4",
+      "size_bytes": 35711267
+    },
+    "bundle/stim/wot1/audio_envelope.bin": {
+      "sha256": "986a903011155e7b1c851355325ab933c6bfd5782744b9ab89e78070c43f54dd",
+      "size_bytes": 52600
+    },
+    "bundle/stim/wot1/audio_envelope.json": {
+      "sha256": "ce2a66e1ad13c2ba654fa143eb2cc49e5f247cc88e387c44bfa8851fe1a8ac2d",
+      "size_bytes": 246
+    },
+    "bundle/stim/wot1/events.json": {
+      "sha256": "c061d5c0fe9bc63db9e1568adb931cb28374c0e77a1424a6b362654e9b1e5565",
+      "size_bytes": 125688
+    },
+    "bundle/stim/wot1/video.mp4": {
+      "sha256": "e7d9eecce3e04830c50b993506588a7af8ed30b8595721010b1992e39a101fe1",
+      "size_bytes": 40642046
+    },
+    "bundle/stim/wot2/audio_envelope.bin": {
+      "sha256": "765ff2cf9317a925e5d394b6844211ef63c5cb943d0a38490ac13b30214cde45",
+      "size_bytes": 48204
+    },
+    "bundle/stim/wot2/audio_envelope.json": {
+      "sha256": "6557f622820db97a9816451b5919d3ec498c363dfd05b14dcf015f84bdea86be",
+      "size_bytes": 245
+    },
+    "bundle/stim/wot2/events.json": {
+      "sha256": "6823c82378949a24091a2193dac159d78fca3b4a34f30a95942f472d9d3c01ea",
+      "size_bytes": 100935
+    },
+    "bundle/stim/wot2/video.mp4": {
+      "sha256": "e2fe62bf006d328ad2d524aaae796bb1e64ceae6098af8c4d639d9cd35d38cb7",
+      "size_bytes": 61343463
+    },
+    "bundle/sub-01/chaplin1/brain.bin": {
+      "sha256": "ecef1d40cd4f0920455b70ac8c3f8c83db8d33ae24132d524779f4087875381e",
+      "size_bytes": 489888
+    },
+    "bundle/sub-01/chaplin1/meta.json": {
+      "sha256": "83b73abead349e04b369651e6041ea7b401c9d4fd7bd9ed3a38ae0377f296121",
+      "size_bytes": 784
+    },
+    "bundle/sub-01/chaplin2/brain.bin": {
+      "sha256": "9a57685053aea3740a96b7fb43d285a368ea80dd7608aa1042cd31f8201ee823",
+      "size_bytes": 459270
+    },
+    "bundle/sub-01/chaplin2/meta.json": {
+      "sha256": "751867dee9ca6115f9ac654b5e90ba3be66e3cdbedaaded0440c389c44962f4b",
+      "size_bytes": 784
+    },
+    "bundle/sub-01/mononoke1/brain.bin": {
+      "sha256": "b737f50339fc922ba4b0a30b688063bca7322cd29396f74b1c987f60151c2682",
+      "size_bytes": 479682
+    },
+    "bundle/sub-01/mononoke1/meta.json": {
+      "sha256": "3aca2f3897485085eb161185149084a17ba441e65193b6064c1b16ed4ca88332",
+      "size_bytes": 788
+    },
+    "bundle/sub-01/mononoke2/brain.bin": {
+      "sha256": "3e8dcb34b6d5623ca7bf9b5d0e2a22d4d61c284a30b7005de5065d50daa3c5af",
+      "size_bytes": 483084
+    },
+    "bundle/sub-01/mononoke2/meta.json": {
+      "sha256": "ebfefc257c0427d15e863c384ed523c9aa5d8d3ab207443a7547e9909edfcf85",
+      "size_bytes": 788
+    },
+    "bundle/sub-01/passepartout1/brain.bin": {
+      "sha256": "03edf512ece94f9dd094d683fd628e7119526194e17a6463e57cbcec7643ed32",
+      "size_bytes": 478548
+    },
+    "bundle/sub-01/passepartout1/meta.json": {
+      "sha256": "a023c61585b0e15a5715b165da9996d7822eafc22220fcf68bee210143884d59",
+      "size_bytes": 804
+    },
+    "bundle/sub-01/passepartout2/brain.bin": {
+      "sha256": "b2ca3fcf3e541b769993275337c550507292efd5d959df571ca9d286dd69fc2a",
+      "size_bytes": 494424
+    },
+    "bundle/sub-01/passepartout2/meta.json": {
+      "sha256": "747bfd9129edbd0c50cd35f7617d0af60ba904ec6d5a223b87df6d09381048f1",
+      "size_bytes": 804
+    },
+    "bundle/sub-01/planetearth1/brain.bin": {
+      "sha256": "93395d389a6edd78b1a6824a60897aa0f41e52d0f62ac24aded0e36bb7ad51a1",
+      "size_bytes": 491022
+    },
+    "bundle/sub-01/planetearth1/meta.json": {
+      "sha256": "19724d1863c31a5854e1fe48ba27f4c1781ee0eb2d1ab611c5433380e3a4bbfb",
+      "size_bytes": 800
+    },
+    "bundle/sub-01/planetearth2/brain.bin": {
+      "sha256": "354c85ea6444e2af297893c5fb3e42d2cbcc89efb4ff79e7ded58be1de555d65",
+      "size_bytes": 474012
+    },
+    "bundle/sub-01/planetearth2/meta.json": {
+      "sha256": "b288d2917dc2f38ee4209b38c1abcc4b541015aa4a407f675632581c49713f4d",
+      "size_bytes": 800
+    },
+    "bundle/sub-01/pulpfiction1/brain.bin": {
+      "sha256": "a3d255c369be9b8b903a13c1276617ee89066a2ba7e4f5c8db00c587ad1ffc0a",
+      "size_bytes": 530712
+    },
+    "bundle/sub-01/pulpfiction1/meta.json": {
+      "sha256": "045db1a4d01b5dfb864cfd86b9b56138800355097dfde1b7a1d268631ab1ddbe",
+      "size_bytes": 800
+    },
+    "bundle/sub-01/pulpfiction2/brain.bin": {
+      "sha256": "9fe5ba20279fd98d2880c9b2812aab8f34aa2fcb6fae45b6623111bac7c38648",
+      "size_bytes": 428652
+    },
+    "bundle/sub-01/pulpfiction2/meta.json": {
+      "sha256": "63ba53b717674861663cc81d244fd587fe5d295e1f52b7df87c7fcd8b9d3c561",
+      "size_bytes": 800
+    },
+    "bundle/sub-01/wot1/brain.bin": {
+      "sha256": "3e7863cbcec804e489575a9530d6013d71ab40f4b42d0f64a5c6cba99a689bda",
+      "size_bytes": 400302
+    },
+    "bundle/sub-01/wot1/meta.json": {
+      "sha256": "2734e839cf7b955d76e81052a8fb64e894f837d205a1137f65b90d568bca9afc",
+      "size_bytes": 768
+    },
+    "bundle/sub-01/wot2/brain.bin": {
+      "sha256": "89329b63da728f8c79bc8d14d4096770a89aba47d2fe687e7f263710dcefaa20",
+      "size_bytes": 367416
+    },
+    "bundle/sub-01/wot2/meta.json": {
+      "sha256": "a0985c944b98ca18bfbd1a7948c51901bd1b5b1b0640ff5a0796d9555592822f",
+      "size_bytes": 768
+    },
+    "demo/atlas/sub-01/bg.webp": {
+      "sha256": "6795df28a7404b79f47a2eb808d1aacbb00875e0ab36f545587ba6b37b81ac1d",
+      "size_bytes": 574458
+    },
+    "demo/atlas/sub-01/labels.png": {
+      "sha256": "538e486143751341b5a277588883ef9bdc63c25e40c2f2c6b7337052d7179332",
+      "size_bytes": 135930
+    },
+    "demo/atlas/sub-01/parcels.json": {
+      "sha256": "2a3a53fdceb421441fdda14a908a42c270ab94203bb7213633215b0c56d0b5eb",
+      "size_bytes": 223512
+    },
+    "demo/atlas/sub-01/surf_bg.png": {
+      "sha256": "aa66c1003ae5610777131fe3b8a147055f8635ff5e958b7b6353242d3af6a50f",
+      "size_bytes": 49465
+    },
+    "demo/atlas/sub-01/surf_labels.png": {
+      "sha256": "079ef7858e9028ec3638ba631c9e62983d16367d730db26f4e90236b326f3137",
+      "size_bytes": 110925
+    },
+    "demo/index.json": {
+      "sha256": "c467a96b24cd38890274e1be018aba466f4209a61909fdcb69372c3f01dfa77f",
+      "size_bytes": 4229
+    },
+    "demo/stim/chaplin1/audio_envelope.bin": {
+      "sha256": "d12cc7c601f4df2dc14676e985561205ee310a5bf647e7612c252d53c446f06f",
+      "size_bytes": 6000
+    },
+    "demo/stim/chaplin1/audio_envelope.json": {
+      "sha256": "e19cfb230ed3f3e654e187760eaa52670a3f735fae1fbb5c8e53aff196cd7e44",
+      "size_bytes": 246
+    },
+    "demo/stim/chaplin1/events.json": {
+      "sha256": "b664b1707f016a97fe7b4cb93c126bb7caed32ebf89266cfc694f44a6268ef83",
+      "size_bytes": 39
+    },
+    "demo/stim/chaplin1/video.mp4": {
+      "sha256": "74796c657904da32a11afd4c013574d09b0f134fd0ce058fb8120a3c2d722df0",
+      "size_bytes": 209683
+    },
+    "demo/stim/mononoke1/audio_envelope.bin": {
+      "sha256": "51e3b1b8a2ff597d58bc0299bd26cee4e01f8f95b10090bbd16616e9a8be6543",
+      "size_bytes": 6000
+    },
+    "demo/stim/mononoke1/audio_envelope.json": {
+      "sha256": "72cd903d062636169084973679e19f372ed754e5d35237c0b410e79b5c95bf1e",
+      "size_bytes": 246
+    },
+    "demo/stim/mononoke1/events.json": {
+      "sha256": "f2ad1592e18944e71093a319721008ce68692f0742dc3d81b9713495725f4282",
+      "size_bytes": 4848
+    },
+    "demo/stim/mononoke1/video.mp4": {
+      "sha256": "45f134839b6747d8d81381626d371c8583c3e34ba80aa34e06fcdd82d942654f",
+      "size_bytes": 358536
+    },
+    "demo/stim/passepartout1/audio_envelope.bin": {
+      "sha256": "3d175a40cf59f6ba3b1d36f05d403b8b351ebae237c7bebacf0148966fd801a5",
+      "size_bytes": 6000
+    },
+    "demo/stim/passepartout1/audio_envelope.json": {
+      "sha256": "01ca17510305e53708dc132fab7ef2c27ac8df900eba7177e808eb011d6feabd",
+      "size_bytes": 246
+    },
+    "demo/stim/passepartout1/events.json": {
+      "sha256": "9c29b57fe49253d2a8382a75b9f4b9a0a5106835f5d276e87e3f3a42f8e0dffd",
+      "size_bytes": 20585
+    },
+    "demo/stim/passepartout1/video.mp4": {
+      "sha256": "39d0760c40a736f6412f9076a3350dd5c80891c54345332bed3e7425cf63cdb0",
+      "size_bytes": 227948
+    },
+    "demo/stim/planetearth1/audio_envelope.bin": {
+      "sha256": "8fec262d7069d88573bb7f25b87ec876961a1ec78924b443935d4a58fdc4d225",
+      "size_bytes": 6000
+    },
+    "demo/stim/planetearth1/audio_envelope.json": {
+      "sha256": "0fc7e6f4d7210a7ae13abfa6c4efb24e6b46c609b9c6e39d4f55884cefefe24b",
+      "size_bytes": 246
+    },
+    "demo/stim/planetearth1/events.json": {
+      "sha256": "b8580800a4ff6d38ba1b4a61189c5ef4af5989c6f5df47bb0de4318e4a9e47d9",
+      "size_bytes": 8350
+    },
+    "demo/stim/planetearth1/video.mp4": {
+      "sha256": "fa8193f19092dcb9ada1e84a3d66d1caec5aad5e1c3102bb6b24982ed1ff208c",
+      "size_bytes": 224256
+    },
+    "demo/stim/pulpfiction1/audio_envelope.bin": {
+      "sha256": "66c62d0f813e08dd6b194a3f087fa7f70f277662234d9aa4a367545c44798211",
+      "size_bytes": 6000
+    },
+    "demo/stim/pulpfiction1/audio_envelope.json": {
+      "sha256": "be020565aad8156f1a5d2799412513a274a684f8f622c54ffb5bc9806abfbcba",
+      "size_bytes": 246
+    },
+    "demo/stim/pulpfiction1/events.json": {
+      "sha256": "86485b423e23286861e5dd5f6152a8e691a66dc87ec43effa085ea8c782aa38f",
+      "size_bytes": 5857
+    },
+    "demo/stim/pulpfiction1/video.mp4": {
+      "sha256": "1388586f986b9360446d1370717f63b8df8c13beec5dfb014db7aed6e513500e",
+      "size_bytes": 148298
+    },
+    "demo/stim/wot1/audio_envelope.bin": {
+      "sha256": "5e150a1bc8e1f835506a2e0c53d4f103707146019b08a9bd67e44cd76f37f5e1",
+      "size_bytes": 6000
+    },
+    "demo/stim/wot1/audio_envelope.json": {
+      "sha256": "f79f8c84658c7a5eba0d4fb1c4df1cc2cfb220c3a237ac5b047ea3f48d23e6d9",
+      "size_bytes": 246
+    },
+    "demo/stim/wot1/events.json": {
+      "sha256": "58676e6881258ca524197be215ed289e2ad0a9cd040b0b3e272323920d63126f",
+      "size_bytes": 16896
+    },
+    "demo/stim/wot1/video.mp4": {
+      "sha256": "4fc1e504f78c1b8460accf5a9c4fd53b8f1988559e478e1312a334909620ae84",
+      "size_bytes": 154160
+    },
+    "demo/sub-01/chaplin1/brain.bin": {
+      "sha256": "0a8416ccf8353f48eb1e5c64299d6fb3dccbfc5d2b62aa0d16a597492b7c8e8d",
+      "size_bytes": 46494
+    },
+    "demo/sub-01/chaplin1/meta.json": {
+      "sha256": "87ebb9959ebbed1cdadfe2983e03d8c6a4dc640f1d82ff0533c5b53a57d06e41",
+      "size_bytes": 525
+    },
+    "demo/sub-01/mononoke1/brain.bin": {
+      "sha256": "7fca01acd8983348a0a838c9ea90b1a714201b27b75ed1b4cb23cebc81ef5b58",
+      "size_bytes": 46494
+    },
+    "demo/sub-01/mononoke1/meta.json": {
+      "sha256": "e4f2fe035dae416271ce1986fb7ee43dcea02c0b8426bcb25cb159f2a6624daa",
+      "size_bytes": 530
+    },
+    "demo/sub-01/passepartout1/brain.bin": {
+      "sha256": "6b65cb1ab9990ac80cd4f30ebd5f49d9e9d451431918bd23af28177288a76210",
+      "size_bytes": 46494
+    },
+    "demo/sub-01/passepartout1/meta.json": {
+      "sha256": "e473e3530d98ec5c7145e286548abbc81ceb88e72f60b66f3af4874e34c8c921",
+      "size_bytes": 538
+    },
+    "demo/sub-01/planetearth1/brain.bin": {
+      "sha256": "90a0abbfd8700a270228fb7a6e7d99185630415f1601ed212e07ea89abb13be3",
+      "size_bytes": 46494
+    },
+    "demo/sub-01/planetearth1/meta.json": {
+      "sha256": "1a5a5dbc51afd546a752e3193f8cf66a72110351abcf4d6d468edc2c455c0153",
+      "size_bytes": 532
+    },
+    "demo/sub-01/pulpfiction1/brain.bin": {
+      "sha256": "98043b097dd5c7d4e627d3b895ad58fd01f08414a8f821c9528c1d380e8cb7f9",
+      "size_bytes": 47628
+    },
+    "demo/sub-01/pulpfiction1/meta.json": {
+      "sha256": "d0f3b5d5d2b80a6ef802af126ea721657f2debf572de2618630ec2ad07f05124",
+      "size_bytes": 533
+    },
+    "demo/sub-01/wot1/brain.bin": {
+      "sha256": "1a157b44ed7ebe27834ca28577c4041dcdf9fd7565537e2c0384c285d479c256",
+      "size_bytes": 46494
+    },
+    "demo/sub-01/wot1/meta.json": {
+      "sha256": "f437aeb3d8c5c4e56d0efe26f71d8f9a101d20fd8bb79c64d564aa2072afc6d6",
+      "size_bytes": 516
+    },
+    "demo_player/brainsprite.js": {
+      "sha256": "8ed89501bc14ca7a428907419226ae71ba00aeaf6a9da91b983d2bdac687ec2b",
+      "size_bytes": 20912
+    },
+    "demo_player/config.json": {
+      "sha256": "4ac3b629737e9e528c03202ff670e351bf44e9a179b5eae056dbf8287a792bc7",
+      "size_bytes": 1009
+    },
+    "demo_player/index.html": {
+      "sha256": "ed29522a7ae80a832fb5e975197a50c2df89fb343ea2882af236a7a8cfa5eb8a",
+      "size_bytes": 1225
+    },
+    "demo_player/js/bundle.js": {
+      "sha256": "0aac71fb1e925c6159ed6d43dcdd7810b22bbad379590602553c1ea2b20f72f6",
+      "size_bytes": 2439
+    },
+    "demo_player/js/colormap.js": {
+      "sha256": "9419e5643c457666beeca5b74b48e0f90f30aedad13bfddfee7b79a4d4b3b0dd",
+      "size_bytes": 1451
+    },
+    "demo_player/js/dom.js": {
+      "sha256": "71b17da0efcd6dd72f6259eee9da7557f06cfae99da1cd2d8c670960ba673cc9",
+      "size_bytes": 934
+    },
+    "demo_player/js/lanes/brain.js": {
+      "sha256": "1a2f372dbdb1f3efdbde40b2c75d4b17633b630eddbfe7db5e42908f2c17f8e7",
+      "size_bytes": 13043
+    },
+    "demo_player/js/lanes/buttons.js": {
+      "sha256": "0272f6eea8e300cc6b6c8993ca9a39acf4eae376ec01b2917978dd50a016c5bb",
+      "size_bytes": 4688
+    },
+    "demo_player/js/lanes/parcel.js": {
+      "sha256": "3cba7cd4f9b0152e66a00a3f11377a93f269f95119b5bb334de485db2111c11b",
+      "size_bytes": 15759
+    },
+    "demo_player/js/lanes/physio.js": {
+      "sha256": "9fd59951c29d866c109d4c5a02237a45b91b48f375160e693ebfbaea34bf08df",
+      "size_bytes": 7578
+    },
+    "demo_player/js/lanes/video.js": {
+      "sha256": "79c80f3e9319849df4d9227783d5c6d95603af3e9a7a001d4254602133069528",
+      "size_bytes": 11394
+    },
+    "demo_player/js/main.js": {
+      "sha256": "62be7e8fc7c13b0e314983ca6f93d1809b0a582e4c741ffe899323baf7c2d47a",
+      "size_bytes": 12014
+    },
+    "demo_player/js/plot.js": {
+      "sha256": "e98a2b7267fae842c20867c03fd7d958e51622cf130d4dc1c148e3aec4ea2fa9",
+      "size_bytes": 5200
+    },
+    "demo_player/js/selectors.js": {
+      "sha256": "6fec3e6c2720a61ded0071280ee5f17a15bbf47dffdd5a81ed5ccc054d3cc177",
+      "size_bytes": 2234
+    },
+    "demo_player/js/state.js": {
+      "sha256": "b01ad6fb6cc45e8400663f83f1f0e3c8d7da43527193f0b481963c4847df07ad",
+      "size_bytes": 5726
+    },
+    "demo_player/js/timeline.js": {
+      "sha256": "49a074d5ff442aaf5ccc374e1c42784df2e644ee7decd297212ff2a59ba54454",
+      "size_bytes": 10126
+    },
+    "demo_player/js/transport.js": {
+      "sha256": "83580eb55dd949430b406f04ed7b99620e16e84950109ebe0007c0eeb73319ce",
+      "size_bytes": 6373
+    },
+    "demo_player/player.css": {
+      "sha256": "f9ecbdd012a2a2a5c861bc6686c62f71427228398fea654311ccae6db7497960",
+      "size_bytes": 7631
+    },
+    "player/brainsprite.js": {
+      "sha256": "8ed89501bc14ca7a428907419226ae71ba00aeaf6a9da91b983d2bdac687ec2b",
+      "size_bytes": 20912
+    },
+    "player/config.json": {
+      "sha256": "85ab0f6f51fbe11f243a607fe86ff725681935ff0a7975dc6202e0cacadb8a70",
+      "size_bytes": 1049
+    },
+    "player/index.html": {
+      "sha256": "ed29522a7ae80a832fb5e975197a50c2df89fb343ea2882af236a7a8cfa5eb8a",
+      "size_bytes": 1225
+    },
+    "player/js/bundle.js": {
+      "sha256": "0aac71fb1e925c6159ed6d43dcdd7810b22bbad379590602553c1ea2b20f72f6",
+      "size_bytes": 2439
+    },
+    "player/js/colormap.js": {
+      "sha256": "9419e5643c457666beeca5b74b48e0f90f30aedad13bfddfee7b79a4d4b3b0dd",
+      "size_bytes": 1451
+    },
+    "player/js/dom.js": {
+      "sha256": "71b17da0efcd6dd72f6259eee9da7557f06cfae99da1cd2d8c670960ba673cc9",
+      "size_bytes": 934
+    },
+    "player/js/lanes/brain.js": {
+      "sha256": "1a2f372dbdb1f3efdbde40b2c75d4b17633b630eddbfe7db5e42908f2c17f8e7",
+      "size_bytes": 13043
+    },
+    "player/js/lanes/buttons.js": {
+      "sha256": "0272f6eea8e300cc6b6c8993ca9a39acf4eae376ec01b2917978dd50a016c5bb",
+      "size_bytes": 4688
+    },
+    "player/js/lanes/parcel.js": {
+      "sha256": "3cba7cd4f9b0152e66a00a3f11377a93f269f95119b5bb334de485db2111c11b",
+      "size_bytes": 15759
+    },
+    "player/js/lanes/physio.js": {
+      "sha256": "9fd59951c29d866c109d4c5a02237a45b91b48f375160e693ebfbaea34bf08df",
+      "size_bytes": 7578
+    },
+    "player/js/lanes/video.js": {
+      "sha256": "79c80f3e9319849df4d9227783d5c6d95603af3e9a7a001d4254602133069528",
+      "size_bytes": 11394
+    },
+    "player/js/main.js": {
+      "sha256": "62be7e8fc7c13b0e314983ca6f93d1809b0a582e4c741ffe899323baf7c2d47a",
+      "size_bytes": 12014
+    },
+    "player/js/plot.js": {
+      "sha256": "e98a2b7267fae842c20867c03fd7d958e51622cf130d4dc1c148e3aec4ea2fa9",
+      "size_bytes": 5200
+    },
+    "player/js/selectors.js": {
+      "sha256": "6fec3e6c2720a61ded0071280ee5f17a15bbf47dffdd5a81ed5ccc054d3cc177",
+      "size_bytes": 2234
+    },
+    "player/js/state.js": {
+      "sha256": "b01ad6fb6cc45e8400663f83f1f0e3c8d7da43527193f0b481963c4847df07ad",
+      "size_bytes": 5726
+    },
+    "player/js/timeline.js": {
+      "sha256": "49a074d5ff442aaf5ccc374e1c42784df2e644ee7decd297212ff2a59ba54454",
+      "size_bytes": 10126
+    },
+    "player/js/transport.js": {
+      "sha256": "83580eb55dd949430b406f04ed7b99620e16e84950109ebe0007c0eeb73319ce",
+      "size_bytes": 6373
+    },
+    "player/player.css": {
+      "sha256": "f9ecbdd012a2a2a5c861bc6686c62f71427228398fea654311ccae6db7497960",
+      "size_bytes": 7631
+    }
+  },
+  "recorded_at": "2026-12-09T14:50:27+00:00",
+  "repository": {
+    "branch": null,
+    "commit": null,
+    "dirty": true,
+    "remote": null,
+    "toplevel": "/home/pbellec/git/ood.dash"
+  },
+  "schema": "airoh/provenance/1",
+  "tasks": [
+    "run-atlas run-brain run-physio run-video run-events run-alignment run-index run-player"
+  ]
+}

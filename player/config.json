@@ -1,0 +1,8 @@
+{
+  "title": "CNeuroMod ood player",
+  "notice_html": "The videos are altered excerpts of copyrighted works (<cite>The Pawn Shop</cite>, <cite>Princess Mononoke</cite>, <cite>Passe-Partout</cite>, <cite>Planet Earth</cite>, <cite>Pulp Fiction</cite>, <cite>World of Tomorrow</cite>; &copy; their respective rights holders), shown only to illustrate a scientific study.",
+  "selectors": ["group", "segment", "subject", "run"],
+  "tracks": ["speech"],
+  "lanes": {"physio": false},
+  "default_parcel": 174
+}
